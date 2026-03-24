@@ -7,7 +7,7 @@ interface NoteInputProps {
   onSubmit: (content: string) => void
 }
 
-export function NoteInput({ isOpen, position, onClose, onSubmit }: NoteInputProps) {
+export function NoteInput({ isOpen, onClose, onSubmit }: NoteInputProps) {
   const [value, setValue] = useState('')
   const inputRef = useRef<HTMLTextAreaElement>(null)
 

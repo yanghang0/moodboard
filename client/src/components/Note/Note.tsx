@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { cn, COLOR_MAP, type NoteColor } from '@/lib/utils'
+import { cn, COLOR_MAP } from '@/lib/utils'
 import type { Note } from '@/stores/boardStore'
 
 interface NoteCardProps {
